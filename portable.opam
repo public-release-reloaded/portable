@@ -1,9 +1,9 @@
 opam-version: "2.0"
 maintainer: "Jane Street developers"
 authors: ["Jane Street Group, LLC"]
-homepage: "https://github.com/janestreet/portable"
-bug-reports: "https://github.com/janestreet/portable/issues"
-dev-repo: "git+https://github.com/janestreet/portable.git"
+homepage: "https://github.com/public-release-reloaded/portable"
+bug-reports: "https://github.com/public-release-reloaded/portable/issues"
+dev-repo: "git+https://github.com/public-release-reloaded/portable.git#v0.18_preview.130.100+614+reloaded"
 doc: "https://ocaml.janestreet.com/ocaml-core/latest/doc/portable/index.html"
 license: "MIT"
 x-maintenance-intent: ["(latest)"]
