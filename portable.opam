@@ -12,15 +12,15 @@ build: [
 ]
 depends: [
   "ocaml" {>= "5.5.0"}
-  "base"
-  "base_quickcheck"
-  "basement"
-  "capsule"
-  "ppx_compare"
-  "ppx_sexp_conv"
-  "ppx_shorthand"
-  "ppx_template"
-  "dune"            {>= "3.17.0"}
+  "base" {>= "v0.18~" & < "v0.19~"}
+  "base_quickcheck" {>= "v0.18~" & < "v0.19~"}
+  "basement" {>= "v0.18~" & < "v0.19~"}
+  "capsule" {>= "v0.18~" & < "v0.19~"}
+  "ppx_compare" {>= "v0.18~" & < "v0.19~"}
+  "ppx_sexp_conv" {>= "v0.18~" & < "v0.19~"}
+  "ppx_shorthand" {>= "v0.18~" & < "v0.19~"}
+  "ppx_template" {>= "v0.18~" & < "v0.19~"}
+  "dune" {>= "3.17.0"}
 ]
 available: arch != "x86_32"
 synopsis: "Library for parallel programming in OCaml and OxCaml"
